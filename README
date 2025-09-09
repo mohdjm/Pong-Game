@@ -1,0 +1,50 @@
+# Pong Game 🏓  
+
+A simple **Pong clone** built with **JavaScript** and **HTML5 Canvas**, styled with **CSS**.  
+This game features a player-controlled paddle, an AI opponent, and a scoring system.  
+
+---
+
+## 🎮 Features
+- Classic Pong gameplay with player vs AI  
+- Smooth paddle and ball physics  
+- Scoring system (Player vs AI)  
+- Mouse control for the player paddle  
+- Responsive AI paddle movement  
+- Retro-style design with dark theme  
+
+---
+
+## 📂 Project Structure
+- `index.html` → Main HTML file that loads the canvas and scripts  
+- `style.css` → Styles for the game background, canvas, and UI  
+- `script.js` → Game logic (paddles, ball movement, scoring, AI, collisions)  
+
+---
+
+## ⚙️ How to Play
+1. Clone or download this repository.  
+2. Open `index.html` in your browser.  
+3. Move your mouse up and down to control the **left paddle**.  
+4. Try to score points by bouncing the ball past the **AI paddle** on the right.  
+5. First to your target score wins! 🎉  
+
+---
+
+## 🧑‍💻 Skills Practiced
+- JavaScript game loop (`requestAnimationFrame`)  
+- Collision detection (ball & paddles, ball & walls)  
+- Simple AI movement logic  
+- Canvas drawing (shapes, text, animation)  
+- CSS styling and layout  
+
+---
+
+## 🚀 Future Improvements
+- Add difficulty levels for AI  
+- Add sound effects (paddle hit, wall bounce, scoring)  
+- Add start/reset button and winning conditions  
+- Mobile/touch controls support  
+- 2-player local mode  
+
+
